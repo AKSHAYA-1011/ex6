@@ -1,0 +1,29 @@
+# Zephyr build output
+build/
+build*/
+ 
+# VS Code
+.vscode/
+ 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Logs
+*.log
+ 
+# Generated files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+ 
+# West
+.west/
+ 
+# Linux
+*~
+*.sif
